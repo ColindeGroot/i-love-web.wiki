@@ -1,6 +1,6 @@
 # onMount is sveltekit
 
-Using the onMount in sveltekit 
+Using the onMount insvelte 
 ```Svelte
 
 
